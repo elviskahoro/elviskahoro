@@ -38,6 +38,10 @@ ${issue_url}
 
 Read the issue (gh issue view ${num} --repo ${repo} --comments) and implement it.
 
+Run fully autonomously: do not use plan mode and do not wait for plan approval or ask for confirmation. Implement directly, then open the PR.
+
+I do not want to review anything until the PR is ready: every test and CI check must pass first. Run the checks, fix any failures, and keep iterating until they are all green. Only then tell me the PR is ready for review. Do not hand back partial work, drafts, or questions along the way; if you are truly blocked, say exactly what blocks you.
+
 When you open the PR, use our PR template: https://github.com/elviskahoro/oss-hq/blob/main/prompts/conductor/create-pr.md" \
   '{repositoryUrl: $repo, name: $name, message: $msg}')"
 
