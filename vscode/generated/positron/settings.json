@@ -217,5 +217,6 @@
   },
   "kilo-code.new.autocomplete.provider": "kilo",
 "kilo-code.new.autocomplete.model": "mistralai/codestral-2508",
-"chat.disableAIFeatures": false
+"chat.disableAIFeatures": false,
+"githubPullRequests.pushBranch": "always"
 }
