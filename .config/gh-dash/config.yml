@@ -7,19 +7,19 @@ prSections:
       filters: is:open involves:@me -author:@me
 issuesSections:
     - title: Open Issues
-      filters: is:open is:issue involves:@me archived:false -label:blocked sort:created-desc
+      filters: is:open is:issue involves:@me user:elviskahoro -repo:elviskahoro/gtm-sdk archived:false -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc
     - title: linear-inbox
-      filters: is:open is:issue involves:@me -label:blocked sort:created-desc repo:SanhedrinTech/linear-inbox
+      filters: is:open is:issue involves:@me -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc repo:SanhedrinTech/linear-inbox
     - title: gtm-sdk
-      filters: is:open is:issue involves:@me -label:blocked sort:created-desc repo:elviskahoro/gtm-sdk
+      filters: is:open is:issue involves:@me -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc repo:elviskahoro/gtm-sdk
     - title: attio
-      filters: is:open is:issue involves:@me -label:blocked sort:created-desc repo:elviskahoro/sdk-python-attio
+      filters: is:open is:issue involves:@me -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc repo:elviskahoro/sdk-python-attio
     - title: linear
-      filters: is:open is:issue involves:@me -label:blocked sort:created-desc repo:elviskahoro/sdk-python-linear
+      filters: is:open is:issue involves:@me -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc repo:elviskahoro/sdk-python-linear
     - title: ai
-      filters: is:open is:issue involves:@me -label:blocked sort:created-desc repo:SanhedrinTech/ai
+      filters: is:open is:issue involves:@me -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc repo:SanhedrinTech/ai
     - title: isabel-may
-      filters: is:open is:issue author:isabel-may org:SanhedrinTech sort:created-desc
+      filters: is:open is:issue author:isabel-may org:SanhedrinTech -label:"status::blocked" -label:"status::blocked-external" -label:"status::deferred" -label:"status::in_progress" -label:gas-city -label:no-conductor sort:created-desc
 notificationsSections:
     - title: All
       filters: ""
