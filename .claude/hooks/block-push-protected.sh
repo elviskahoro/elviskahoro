@@ -25,6 +25,16 @@ cwd=$(printf '%s' "${input}" | jq -r '.cwd // .tool_input.cwd // empty')
 [[ -z ${cwd} ]] && cwd=${PWD}
 branch=$(git -C "${cwd}" rev-parse --abbrev-ref HEAD 2>/dev/null || echo "")
 
+# Per-repo opt-out: the kson fork is a CI-only fork the user lets Claude push to directly.
+origin_url=$(git -C "${cwd}" remote get-url origin 2>/dev/null || echo "")
+case "${origin_url}" in
+*elviskahoro/kson | *elviskahoro/kson.git)
+  echo '{}'
+  exit 0
+  ;;
+*) ;;
+esac
+
 case "${branch}" in
 main | master | release/* | releases/*)
   msg="Refusing to git push on protected branch '${branch}'. Ask the user to push, or prefix the command with ALLOW_PROTECTED_PUSH=1 after explicit confirmation."
