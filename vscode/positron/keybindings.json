@@ -369,7 +369,7 @@
   },
   {
     "key": "shift+cmd+c",
-    "command": "copyRelativeFilePath",
+    "command": "copyFilePath",
     "when": "!editorFocus"
   },
   {

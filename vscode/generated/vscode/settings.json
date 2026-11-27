@@ -177,7 +177,7 @@
   "breadcrumbs.symbolSortOrder": "type",
   "outline.showConstants": false,
   "outline.showVariables": false,
-  "extensions.autoUpdate": "on",
+  "extensions.autoUpdate": "onlyEnabledExtensions",
   "vim.mouseSelectionGoesIntoVisualMode": false,
   "vim.hlsearch": true,
   "vim.highlightedyank.enable": true,
@@ -199,10 +199,5 @@
     "plaintext": false,
     "markdown": false,
     "scminput": false
-  },
-  "extensions.supportAgentsWindow": {
-    "monokai.theme-monokai-pro-vscode": true
-  },
-  "chat.useHooks": true,
-  "github.copilot.chat.otel.dbSpanExporter.enabled": true
+  }
 }

@@ -450,7 +450,7 @@
   },
   {
     "key": "shift+cmd+c",
-    "command": "copyRelativeFilePath",
+    "command": "copyFilePath",
     "when": "!editorFocus"
   },
   {
@@ -1021,7 +1021,7 @@
   },
   {
     "key": "shift+cmd+c",
-    "command": "copyRelativeFilePath",
+    "command": "copyFilePath",
     "when": "!editorFocus"
   },
   {

@@ -105,8 +105,8 @@
   {
     "context": "ProjectPanel",
     "bindings": {
-      // shift-cmd-c copies the relative file path of selected file in file explorer
-      "shift-cmd-c": "project_panel::CopyRelativePath",
+      // shift-cmd-c copies the absolute file path of selected file in file explorer
+      "shift-cmd-c": "project_panel::CopyPath",
     },
   },
 ]
