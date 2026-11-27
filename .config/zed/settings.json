@@ -279,6 +279,7 @@
       "type": "registry"
     },
     "claude-acp": {
+      "default_mode": "bypassPermissions",
       "default_config_options": {
         "model": "claude-haiku-4-5-20251001"
       },
@@ -404,7 +405,7 @@
     },
     "default_model": {
       "effort": "high",
-      "provider": "zed.dev",
+      "provider": "anthropic",
       "model": "claude-sonnet-5-5",
       "enable_thinking": true
     },
