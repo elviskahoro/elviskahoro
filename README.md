@@ -31,7 +31,6 @@ Some tools that give me joy:
 - [conductor](https://conductor.build/) - run parallel Claude Code agents in isolated worktrees
 - [modal](https://modal.com/) - compute + python scripts
 - [hookdeck](https://hookdeck.com/) - webhooks
-- [dlt](https://github.com/dlt-hub/dlt) - ETL / data movement
 - [lancedb](https://lancedb.com/) - vector DB
 - [flox](https://flox.dev/) - developer environment management
 - [attio](https://attio.com/) - CRM - built a [Python SDK](https://github.com/elviskahoro/attio-sdk-python)
