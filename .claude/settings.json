@@ -1,4 +1,9 @@
 {
+  "includeCoAuthoredBy": false,
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "cleanupPeriodDays": 1095,
   "env": {
     "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
